@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Aman Soudagar, software engineer</title>
+  <desc id="desc">Five coloured transit lines run under the name and branch to Languages, Interface, Backend, Machine learning and Delivery.</desc>
+  <defs><clipPath id="panel"><rect width="1200" height="390" rx="20"/></clipPath></defs>
+  <rect width="1200" height="390" rx="20" fill="#EDF1F5"/>
+  <g id="lines" fill="none" stroke-width="9" stroke-linejoin="round" clip-path="url(#panel)">
+    <path d="M0 290H640.0L868.0 62H890" stroke="#D7263D"/>
+    <path d="M0 304H645.8L821.8 128H890" stroke="#0062C4"/>
+    <path d="M0 318H651.6L775.6 194H890" stroke="#00804A"/>
+    <path d="M0 332H657.4L729.4 260H890" stroke="#B86E00"/>
+    <path d="M0 346H663.2L683.2 326H890" stroke="#7B3FA0"/>
+  </g>
+  <g id="termini" font-size="28" font-weight="600">
+    <circle cx="896" cy="62" r="12" fill="#EDF1F5" stroke="#D7263D" stroke-width="7"/><text x="924" y="72" fill="#14203A">Languages</text>
+    <circle cx="896" cy="128" r="12" fill="#EDF1F5" stroke="#0062C4" stroke-width="7"/><text x="924" y="138" fill="#14203A">Interface</text>
+    <circle cx="896" cy="194" r="12" fill="#EDF1F5" stroke="#00804A" stroke-width="7"/><text x="924" y="204" fill="#14203A">Backend</text>
+    <circle cx="896" cy="260" r="12" fill="#EDF1F5" stroke="#B86E00" stroke-width="7"/><text x="924" y="270" fill="#14203A">Machine learning</text>
+    <circle cx="896" cy="326" r="12" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="7"/><text x="924" y="336" fill="#14203A">Delivery</text>
+  </g>
+  <g id="identity">
+    <text x="56" y="82" font-size="28" font-weight="600" fill="#4C5A73">Software engineer</text>
+    <text x="52" y="164" font-size="82" font-weight="800" letter-spacing="-2" fill="#14203A">Aman Soudagar</text>
+    <text x="56" y="216" font-size="28" fill="#14203A">Web interfaces, backend APIs</text>
+    <text x="56" y="252" font-size="28" fill="#14203A">and machine learning</text>
+  </g>
+</svg>

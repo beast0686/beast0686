@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="728" viewBox="0 0 1200 728" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Tech stack map</title>
+  <desc id="desc">Five transit lines, one per area, with each tool as a stop. Languages: C, C++, Java, JavaScript, Python, PHP, LaTeX. Interface: HTML5, CSS3, Tailwind CSS, Bootstrap, React, Figma. Backend: Node.js, Express, Django, FastAPI, MongoDB, MySQL, PostgreSQL. Machine learning: NumPy, Pandas, Matplotlib, scikit-learn, TensorFlow, PyTorch, OpenCV, Streamlit. Delivery: Git, GitHub, GitLab, GitHub Actions, Docker, Netlify, AWS, Google Cloud.</desc>
+  <defs><clipPath id="panel"><rect width="1200" height="728" rx="20"/></clipPath></defs>
+  <rect width="1200" height="728" rx="20" fill="#EDF1F5"/>
+  <g id="languages">
+    <text x="56" y="98" font-size="28" font-weight="700" fill="#14203A">Languages</text>
+    <path d="M346 88H963" stroke="#D7263D" stroke-width="9"/>
+    <circle cx="346" cy="88" r="9" fill="#EDF1F5" stroke="#D7263D" stroke-width="6"/><text x="346" y="62" text-anchor="middle" font-size="24" fill="#14203A">C</text>
+    <circle cx="449" cy="88" r="9" fill="#EDF1F5" stroke="#D7263D" stroke-width="6"/><text x="449" y="130" text-anchor="middle" font-size="24" fill="#14203A">C++</text>
+    <circle cx="552" cy="88" r="9" fill="#EDF1F5" stroke="#D7263D" stroke-width="6"/><text x="552" y="62" text-anchor="middle" font-size="24" fill="#14203A">Java</text>
+    <circle cx="655" cy="88" r="9" fill="#EDF1F5" stroke="#D7263D" stroke-width="6"/><text x="655" y="130" text-anchor="middle" font-size="24" fill="#14203A">JavaScript</text>
+    <circle cx="757" cy="88" r="9" fill="#EDF1F5" stroke="#D7263D" stroke-width="6"/><text x="757" y="62" text-anchor="middle" font-size="24" fill="#14203A">Python</text>
+    <circle cx="860" cy="88" r="9" fill="#EDF1F5" stroke="#D7263D" stroke-width="6"/><text x="860" y="130" text-anchor="middle" font-size="24" fill="#14203A">PHP</text>
+    <circle cx="963" cy="88" r="9" fill="#EDF1F5" stroke="#D7263D" stroke-width="6"/><text x="963" y="62" text-anchor="middle" font-size="24" fill="#14203A">LaTeX</text>
+  </g>
+  <g id="interface">
+    <text x="56" y="236" font-size="28" font-weight="700" fill="#14203A">Interface</text>
+    <path d="M346 226H860" stroke="#0062C4" stroke-width="9"/>
+    <circle cx="346" cy="226" r="9" fill="#EDF1F5" stroke="#0062C4" stroke-width="6"/><text x="346" y="200" text-anchor="middle" font-size="24" fill="#14203A">HTML5</text>
+    <circle cx="449" cy="226" r="9" fill="#EDF1F5" stroke="#0062C4" stroke-width="6"/><text x="449" y="268" text-anchor="middle" font-size="24" fill="#14203A">CSS3</text>
+    <circle cx="552" cy="226" r="9" fill="#EDF1F5" stroke="#0062C4" stroke-width="6"/><text x="552" y="200" text-anchor="middle" font-size="24" fill="#14203A">Tailwind CSS</text>
+    <circle cx="655" cy="226" r="9" fill="#EDF1F5" stroke="#0062C4" stroke-width="6"/><text x="655" y="268" text-anchor="middle" font-size="24" fill="#14203A">Bootstrap</text>
+    <circle cx="757" cy="226" r="9" fill="#EDF1F5" stroke="#0062C4" stroke-width="6"/><text x="757" y="200" text-anchor="middle" font-size="24" fill="#14203A">React</text>
+    <circle cx="860" cy="226" r="9" fill="#EDF1F5" stroke="#0062C4" stroke-width="6"/><text x="860" y="268" text-anchor="middle" font-size="24" fill="#14203A">Figma</text>
+  </g>
+  <g id="backend">
+    <text x="56" y="374" font-size="28" font-weight="700" fill="#14203A">Backend</text>
+    <path d="M346 364H963" stroke="#00804A" stroke-width="9"/>
+    <circle cx="346" cy="364" r="9" fill="#EDF1F5" stroke="#00804A" stroke-width="6"/><text x="346" y="338" text-anchor="middle" font-size="24" fill="#14203A">Node.js</text>
+    <circle cx="449" cy="364" r="9" fill="#EDF1F5" stroke="#00804A" stroke-width="6"/><text x="449" y="406" text-anchor="middle" font-size="24" fill="#14203A">Express</text>
+    <circle cx="552" cy="364" r="9" fill="#EDF1F5" stroke="#00804A" stroke-width="6"/><text x="552" y="338" text-anchor="middle" font-size="24" fill="#14203A">Django</text>
+    <circle cx="655" cy="364" r="9" fill="#EDF1F5" stroke="#00804A" stroke-width="6"/><text x="655" y="406" text-anchor="middle" font-size="24" fill="#14203A">FastAPI</text>
+    <circle cx="757" cy="364" r="9" fill="#EDF1F5" stroke="#00804A" stroke-width="6"/><text x="757" y="338" text-anchor="middle" font-size="24" fill="#14203A">MongoDB</text>
+    <circle cx="860" cy="364" r="9" fill="#EDF1F5" stroke="#00804A" stroke-width="6"/><text x="860" y="406" text-anchor="middle" font-size="24" fill="#14203A">MySQL</text>
+    <circle cx="963" cy="364" r="9" fill="#EDF1F5" stroke="#00804A" stroke-width="6"/><text x="963" y="338" text-anchor="middle" font-size="24" fill="#14203A">PostgreSQL</text>
+  </g>
+  <g id="machine-learning">
+    <text x="56" y="512" font-size="28" font-weight="700" fill="#14203A">Machine learning</text>
+    <path d="M346 502H1066" stroke="#B86E00" stroke-width="9"/>
+    <circle cx="346" cy="502" r="9" fill="#EDF1F5" stroke="#B86E00" stroke-width="6"/><text x="346" y="476" text-anchor="middle" font-size="24" fill="#14203A">NumPy</text>
+    <circle cx="449" cy="502" r="9" fill="#EDF1F5" stroke="#B86E00" stroke-width="6"/><text x="449" y="544" text-anchor="middle" font-size="24" fill="#14203A">Pandas</text>
+    <circle cx="552" cy="502" r="9" fill="#EDF1F5" stroke="#B86E00" stroke-width="6"/><text x="552" y="476" text-anchor="middle" font-size="24" fill="#14203A">Matplotlib</text>
+    <circle cx="655" cy="502" r="9" fill="#EDF1F5" stroke="#B86E00" stroke-width="6"/><text x="655" y="544" text-anchor="middle" font-size="24" fill="#14203A">scikit-learn</text>
+    <circle cx="757" cy="502" r="9" fill="#EDF1F5" stroke="#B86E00" stroke-width="6"/><text x="757" y="476" text-anchor="middle" font-size="24" fill="#14203A">TensorFlow</text>
+    <circle cx="860" cy="502" r="9" fill="#EDF1F5" stroke="#B86E00" stroke-width="6"/><text x="860" y="544" text-anchor="middle" font-size="24" fill="#14203A">PyTorch</text>
+    <circle cx="963" cy="502" r="9" fill="#EDF1F5" stroke="#B86E00" stroke-width="6"/><text x="963" y="476" text-anchor="middle" font-size="24" fill="#14203A">OpenCV</text>
+    <circle cx="1066" cy="502" r="9" fill="#EDF1F5" stroke="#B86E00" stroke-width="6"/><text x="1066" y="544" text-anchor="middle" font-size="24" fill="#14203A">Streamlit</text>
+  </g>
+  <g id="delivery">
+    <text x="56" y="650" font-size="28" font-weight="700" fill="#14203A">Delivery</text>
+    <path d="M346 640H1066" stroke="#7B3FA0" stroke-width="9"/>
+    <circle cx="346" cy="640" r="9" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="6"/><text x="346" y="614" text-anchor="middle" font-size="24" fill="#14203A">Git</text>
+    <circle cx="449" cy="640" r="9" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="6"/><text x="449" y="682" text-anchor="middle" font-size="24" fill="#14203A">GitHub</text>
+    <circle cx="552" cy="640" r="9" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="6"/><text x="552" y="614" text-anchor="middle" font-size="24" fill="#14203A">GitLab</text>
+    <circle cx="655" cy="640" r="9" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="6"/><text x="655" y="682" text-anchor="middle" font-size="24" fill="#14203A">GitHub Actions</text>
+    <circle cx="757" cy="640" r="9" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="6"/><text x="757" y="614" text-anchor="middle" font-size="24" fill="#14203A">Docker</text>
+    <circle cx="860" cy="640" r="9" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="6"/><text x="860" y="682" text-anchor="middle" font-size="24" fill="#14203A">Netlify</text>
+    <circle cx="963" cy="640" r="9" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="6"/><text x="963" y="614" text-anchor="middle" font-size="24" fill="#14203A">AWS</text>
+    <circle cx="1066" cy="640" r="9" fill="#EDF1F5" stroke="#7B3FA0" stroke-width="6"/><text x="1066" y="682" text-anchor="middle" font-size="24" fill="#14203A">Google Cloud</text>
+  </g>
+</svg>
